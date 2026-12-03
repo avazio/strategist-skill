@@ -25,6 +25,8 @@ for SRC in "$ROOT"/skills/*/; do
   cp "$ROOT/dist/$NAME.skill" "$ROOT/dist/$NAME.zip"
 done
 echo "dist/<name>.skill + .zip: 9 standalone skills, one upload each"
+( cd "$ROOT" && zip -qr "$ROOT/dist/strategist-chatgpt.zip" chatgpt -x '*.DS_Store' )
+echo "dist/strategist-chatgpt.zip: the Custom GPT pack (see chatgpt/README.md)"
 
 # 2. Claude Code
 if [ "$MODE" = "--standalone" ]; then
