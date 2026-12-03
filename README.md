@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="assets/icon.png" width="128" alt="strategist logo: nested frames narrowing to one orange square">
+</p>
+
 <h1 align="center">strategist</h1>
 
 <p align="center">A suite of Claude skills: 9 McKinsey-style thinking tools for any goal, problem or decision, at work or in personal life. Run the whole workflow, or use any tool on its own. It works in English and Russian.</p>
 
 <p align="center">
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-D97757) ![Claude Desktop](https://img.shields.io/badge/Claude_Desktop-.plugin-D97757) ![EN + RU](https://img.shields.io/badge/lang-EN%20%2B%20RU-1f6feb) ![No dependencies](https://img.shields.io/badge/dependencies-none-2ea44f) ![Version](https://img.shields.io/badge/version-2.1.0-6e7681)
+![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-D97757) ![Claude Desktop](https://img.shields.io/badge/Claude_Desktop-.plugin-D97757) ![EN + RU](https://img.shields.io/badge/lang-EN%20%2B%20RU-1f6feb) ![No dependencies](https://img.shields.io/badge/dependencies-none-2ea44f) ![Version](https://img.shields.io/badge/version-2.1.1-6e7681)
 
 </p>
 
@@ -110,6 +114,7 @@ scripts/install.sh         build + validate + Desktop packages + update the plug
 dist/st.plugin             the whole plugin, for Claude Desktop
 dist/*.skill               standalone skill packages (the .zip copies for uploading are git-ignored)
 strategist-workspace/      test outputs, grades, benchmarks per iteration
+assets/                    logo.svg + icon.png (also used as the plugin icon)
 STATUS.md · CHANGELOG.md
 ```
 

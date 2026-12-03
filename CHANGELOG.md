@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.1 (2026-12-03)
+
+### Added
+- Logo (`assets/logo.svg`, `assets/icon.png`, 1024 px): nested frames narrowing to one orange square, the recursive 80/20. It's shown at the top of the README and used as the plugin icon (`plugin/.claude-plugin/icon.png`).
+
 ## 2.1.0 (2026-12-03)
 
 ### Added

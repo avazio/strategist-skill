@@ -102,7 +102,7 @@ def build():
         print(f"built {d.relative_to(ROOT)}/SKILL.md  ({len(text.splitlines())} lines, desc {len(desc)} chars)")
 
 
-VERSION = "2.1.0"
+VERSION = "2.1.1"
 PLUGIN = ROOT / "plugin"          # the "st" plugin (generated, committed so the marketplace can serve it)
 PLUGIN_NAME = "st"
 
@@ -141,6 +141,7 @@ def build_plugin():
         "license": "UNLICENSED",
         "keywords": ["strategy", "decision-making", "80-20", "productivity", "planning", "mckinsey", "russian"],
     }
+    shutil.copyfile(ROOT / "assets" / "icon.png", PLUGIN / ".claude-plugin" / "icon.png")  # plugin listing icon
     (PLUGIN / ".claude-plugin" / "plugin.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (PLUGIN / "README.md").write_text(
         "# st: the strategist plugin\n\n"
