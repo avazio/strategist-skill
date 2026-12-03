@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.0 (2026-12-03)
+
+### Added
+- **ChatGPT version** (`chatgpt/`): a Custom GPT pack. It has the instructions to paste (5,479 of 8,000 characters), the 9 knowledge files (the 8 tools plus the full rules), the icon, 4 conversation starters and setup steps. In ChatGPT you type the tools as plain-text commands: `/8020`, `/decide`, `/focus`, `/all`, `/help` and the rest.
+- `scripts/chatgpt/instructions.md`: a hand-written, shorter orchestrator for ChatGPT. `scripts/build.py` checks that it's under 8,000 characters and names every knowledge file, then copies the tool files unchanged.
+
+### Not tested
+- The Custom GPT hasn't been created or run in ChatGPT yet.
+
 ## 2.1.1 (2026-12-03)
 
 ### Added
