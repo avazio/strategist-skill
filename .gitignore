@@ -10,3 +10,5 @@ progress-state.auto.md
 __pycache__/
 # upload copy of dist/strategist.skill
 dist/*.zip
+# local session log written by ~/.claude/hooks (machine-specific paths)
+_log.md
