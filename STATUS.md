@@ -52,3 +52,11 @@
   - the test marketplace, plugin and cache were then removed, and `~/.codex/config.toml` is clean.
 - Not verified: the upload in ChatGPT itself (Ava's step), and how ChatGPT names or namespaces the skills in the `@` picker.
 - Friction: I shipped a zip for the Custom GPT before checking that ChatGPT had a plugin route. I should have read OpenAI's plugin docs first.
+
+## 2026-12-04: installed on omarchy
+- The repo is now also a Codex marketplace (`.agents/plugins/marketplace.json`, generated; it serves `chatgpt-plugin/`).
+- On omarchy:
+  - Claude Code 2.1.335: `st@strategist-skill` v2.3.0 is enabled, with 9 skills. It's identical to repo `plugin/` (whole-tree sha1 matches). A headless `/st:decide` run gave a correct 40/70 answer.
+  - Codex 0.173: `strategist@strategist-skill` v2.3.0 is enabled. It's identical to `chatgpt-plugin/` (per-file sha1). `codex exec` lists all 9 skills, namespaced as `strategist:st-decide` and so on.
+- On the Mac, Codex has no strategist plugin; the test install was removed. Add it with `codex plugin marketplace add avazio/strategist-skill && codex plugin add strategist@strategist-skill` if wanted.
+- omarchy's Claude sign-in expires 2026-12-09 to 12-12 (CLI warning): run `claude auth login` there before then.
