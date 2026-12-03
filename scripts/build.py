@@ -279,6 +279,15 @@ def build_chatgpt_plugin():
         "manifest (`.codex-plugin/plugin.json`). Upload `dist/strategist-chatgpt-plugin.zip`; its files sit at the archive root.\n\n"
         "In ChatGPT, skills have no slash commands: ask by name (\"use st-decide on this\", \"strategist full review\"), "
         "pick one with `@`, or just describe the situation.\n", encoding="utf-8")
+    # Codex marketplace at repo root: `codex plugin marketplace add avazio/strategist-skill`
+    (ROOT / ".agents" / "plugins").mkdir(parents=True, exist_ok=True)
+    (ROOT / ".agents" / "plugins" / "marketplace.json").write_text(json.dumps({
+        "name": "strategist-skill",
+        "interface": {"displayName": "Strategist"},
+        "plugins": [{"name": "strategist", "source": "./chatgpt-plugin",
+                     "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+                     "category": "Productivity"}],
+    }, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     left = [str(p.relative_to(CHATGPT_PLUGIN)) for p in CHATGPT_PLUGIN.rglob("SKILL.md") if re.search(r"(?<![\w/])/(st-|strategist\b)", p.read_text(encoding="utf-8"))]
     assert not left, ("slash commands left in", left)
     print(f"built chatgpt-plugin/ (strategist v{VERSION}, {len(names)} skills, .codex-plugin manifest)")

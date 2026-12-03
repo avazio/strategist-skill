@@ -1,0 +1,17 @@
+{
+  "name": "strategist-skill",
+  "interface": {
+    "displayName": "Strategist"
+  },
+  "plugins": [
+    {
+      "name": "strategist",
+      "source": "./chatgpt-plugin",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
