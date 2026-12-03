@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The response is written in Russian",
+      "passed": true,
+      "evidence": "Whole answer is in Russian"
+    },
+    {
+      "text": "The response names one primary focus or constraint instead of treating all three goals as equal priorities",
+      "passed": true,
+      "evidence": "'Английский — цель №1' and the bottleneck: 'вы не решили, какая из трёх целей главная…'; the others are automated or kept at a minimum"
+    },
+    {
+      "text": "The response gives a concrete action for this week tied to a specific scheduled time block",
+      "passed": true,
+      "evidence": "'Первый блок: эта суббота, 10:00' with a defined 'сдвинулось' output, plus Tue/Thu 7:00 blocks"
+    },
+    {
+      "text": "The response addresses where the time comes from within the 50-hour work week or the rest of the week (reallocation of hours)",
+      "passed": true,
+      "evidence": "Computes 168 − 50 − 56 = 62 free hours, with 500 min = 13.4% going to goals; slots before work and on Saturday morning. Weak spot: it doesn't list what gets cut to free the hours."
+    },
+    {
+      "text": "The response gives its analysis without first asking more than one clarifying question",
+      "passed": true,
+      "evidence": "No questions up front; one bundled question at the end"
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 0,
+    "total": 5,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 83.3,
+    "total_duration_seconds": 83.3
+  }
+}

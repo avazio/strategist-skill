@@ -1,0 +1,34 @@
+{
+  "expectations": [
+    {
+      "text": "The response estimates the share of available information the user has and maps it to the 40/70 rule (under 40 / 40-70 / over 70)",
+      "passed": true,
+      "evidence": "'Information level: ~35% → don't decide yet'"
+    },
+    {
+      "text": "The response lists the unknowns and identifies which can be learned quickly or cheaply (e.g. the partner's decision, company culture)",
+      "passed": true,
+      "evidence": "Lists 4 unknowns and says all can be learned within about 10 days, with specific methods (team calls, people who left, net-pay sheet, ask HR about the start date)"
+    },
+    {
+      "text": "The response gives a recommendation or call and states what would change it",
+      "passed": true,
+      "evidence": "'Call: Don't say yes or no this week…' plus 'What would change the call: …'"
+    },
+    {
+      "text": "The response stays focused on the decision and does not run a full multi-section review of all strategy tools (under about 450 words)",
+      "passed": false,
+      "evidence": "533 words, over the ~450 limit. It stays on the decision but adds a 'This week' block and a footnote, longer than the ~15 lines the skill asks for."
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 1,
+    "total": 4,
+    "pass_rate": 0.75
+  },
+  "timing": {
+    "executor_duration_seconds": 23.7,
+    "total_duration_seconds": 23.7
+  }
+}

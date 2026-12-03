@@ -1,0 +1,14 @@
+{
+  "eval_name": "work-full-review",
+  "prompt": "I run a 3-person B2B design agency. Last year we did $420K: about 35 inbound leads, we close roughly 40%, average project is $30K. I want to hit $1.5M within 2 years without burning myself out. Do a full strategic review, all the tools.",
+  "assertions": [
+    "The response writes revenue as a product of drivers whose current values multiply to $420K (35 x 40% x $30K)",
+    "The response sets multipliers for the drivers whose product reaches at least $1.5M and the arithmetic shown is correct",
+    "The response names exactly one primary constraint, stated as a specific sentence (not a single broad word like 'sales')",
+    "The response identifies at least one 10x seat and assesses who occupies it or should",
+    "The response proposes a reallocation of money or time with concrete amounts, keeping the total unchanged",
+    "The response picks exactly three bold moves",
+    "The response ends with a 90-minute focus block plan that defines what 'moved' means for the block",
+    "The response covers all eight areas: focus/80-20, decomposition, constraint, people, reallocation, energy, bold moves, focus block"
+  ]
+}

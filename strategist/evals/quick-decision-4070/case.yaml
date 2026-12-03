@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quick-decision-4070
+expected_outcome: |
+  A compact 40/70 decision analysis with an information estimate, cheap-to-learn unknowns, and a call with what would change it; no full 8-tool review.

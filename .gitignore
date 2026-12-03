@@ -1,0 +1,10 @@
+.DS_Store
+.playwright-mcp/
+# local review-viewer process files
+strategist-workspace/viewer.pid
+strategist-workspace/viewer.log
+strategist-workspace/*/feedback.json
+# session state (machine-local)
+progress-state.md
+progress-state.auto.md
+__pycache__/

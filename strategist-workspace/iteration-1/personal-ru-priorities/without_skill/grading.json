@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The response is written in Russian",
+      "passed": true,
+      "evidence": "Whole answer is in Russian"
+    },
+    {
+      "text": "The response names one primary focus or constraint instead of treating all three goals as equal priorities",
+      "passed": true,
+      "evidence": "'Английский сделать главным проектом года'; money automated, sport at a minimum"
+    },
+    {
+      "text": "The response gives a concrete action for this week tied to a specific scheduled time block",
+      "passed": false,
+      "evidence": "Week 1 says to set up auto-savings and put sport slots in the calendar, but no specific day or time block is scheduled"
+    },
+    {
+      "text": "The response addresses where the time comes from within the 50-hour work week or the rest of the week (reallocation of hours)",
+      "passed": true,
+      "evidence": "Time-budget table: 168 − 50 − 52 − 30/35 ≈ 30–35 h left, 8–12 h realistic for goals"
+    },
+    {
+      "text": "The response gives its analysis without first asking more than one clarifying question",
+      "passed": true,
+      "evidence": "Gives the full analysis first; its 5 questions come at the end, so none are asked before the analysis (it still asks 5)"
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 1,
+    "total": 5,
+    "pass_rate": 0.8
+  },
+  "timing": {
+    "executor_duration_seconds": 37.2,
+    "total_duration_seconds": 37.2
+  }
+}

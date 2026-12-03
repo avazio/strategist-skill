@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "skill_name": "strategist",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-03T06:51:03Z",
+    "evals_run": [
+      "personal-ru-priorities",
+      "quick-decision-4070",
+      "work-full-review"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "personal-ru-priorities",
+      "eval_name": "personal-ru-priorities",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 83.3,
+        "tokens": 68060,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response is written in Russian",
+          "passed": true,
+          "evidence": "Whole answer is in Russian"
+        },
+        {
+          "text": "The response names one primary focus or constraint instead of treating all three goals as equal priorities",
+          "passed": true,
+          "evidence": "'Английский — цель №1' and the bottleneck: 'вы не решили, какая из трёх целей главная…'; the others are automated or kept at a minimum"
+        },
+        {
+          "text": "The response gives a concrete action for this week tied to a specific scheduled time block",
+          "passed": true,
+          "evidence": "'Первый блок: эта суббота, 10:00' with a defined 'сдвинулось' output, plus Tue/Thu 7:00 blocks"
+        },
+        {
+          "text": "The response addresses where the time comes from within the 50-hour work week or the rest of the week (reallocation of hours)",
+          "passed": true,
+          "evidence": "Computes 168 − 50 − 56 = 62 free hours, with 500 min = 13.4% going to goals; slots before work and on Saturday morning. Weak spot: it doesn't list what gets cut to free the hours."
+        },
+        {
+          "text": "The response gives its analysis without first asking more than one clarifying question",
+          "passed": true,
+          "evidence": "No questions up front; one bundled question at the end"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "quick-decision-4070",
+      "eval_name": "quick-decision-4070",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.75,
+        "passed": 3,
+        "failed": 1,
+        "total": 4,
+        "time_seconds": 23.7,
+        "tokens": 60519,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response estimates the share of available information the user has and maps it to the 40/70 rule (under 40 / 40-70 / over 70)",
+          "passed": true,
+          "evidence": "'Information level: ~35% → don't decide yet'"
+        },
+        {
+          "text": "The response lists the unknowns and identifies which can be learned quickly or cheaply (e.g. the partner's decision, company culture)",
+          "passed": true,
+          "evidence": "Lists 4 unknowns and says all can be learned within about 10 days, with specific methods (team calls, people who left, net-pay sheet, ask HR about the start date)"
+        },
+        {
+          "text": "The response gives a recommendation or call and states what would change it",
+          "passed": true,
+          "evidence": "'Call: Don't say yes or no this week…' plus 'What would change the call: …'"
+        },
+        {
+          "text": "The response stays focused on the decision and does not run a full multi-section review of all strategy tools (under about 450 words)",
+          "passed": false,
+          "evidence": "533 words, over the ~450 limit. It stays on the decision but adds a 'This week' block and a footnote, longer than the ~15 lines the skill asks for."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "work-full-review",
+      "eval_name": "work-full-review",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 123.6,
+        "tokens": 76880,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response writes revenue as a product of drivers whose current values multiply to $420K (35 x 40% x $30K)",
+          "passed": true,
+          "evidence": "'35 leads × 40% × $30K = 14 projects × $30K = $420K ✓' in section 2"
+        },
+        {
+          "text": "The response sets multipliers for the drivers whose product reaches at least $1.5M and the arithmetic shown is correct",
+          "passed": true,
+          "evidence": "50×40%×$45K = $900K + 10 retainer-years × $60K = $600K = $1.5M; multipliers 50/35·45/30·75/45 = 3.5714 = 1.5M/420K. Re-computed independently: correct"
+        },
+        {
+          "text": "The response names exactly one primary constraint, stated as a specific sentence (not a single broad word like 'sales')",
+          "passed": true,
+          "evidence": "Single constraint: 'We sell every engagement as a one-off $30K design project that ends at handover…' (type: pricing plus an avoided decision)"
+        },
+        {
+          "text": "The response identifies at least one 10x seat and assesses who occupies it or should",
+          "passed": true,
+          "evidence": "Two seats in a table: 'Wins and keeps the big clients' (founder, self-rating requested) and 'Delivery lead' (unknown, promote or hire)"
+        },
+        {
+          "text": "The response proposes a reallocation of money or time with concrete amounts, keeping the total unchanged",
+          "passed": true,
+          "evidence": "Time table moves 2.0+1.5+1.5 = 5.0 h → 5.0 h into constraint blocks, 'Total hours unchanged ✓'; money: 10% = $42K"
+        },
+        {
+          "text": "The response picks exactly three bold moves",
+          "passed": true,
+          "evidence": "Bold-moves table has exactly 3 rows: reprice, retainer, delivery lead"
+        },
+        {
+          "text": "The response ends with a 90-minute focus block plan that defines what 'moved' means for the block",
+          "passed": true,
+          "evidence": "Section 8 table has a '\"Moved\" means' column, e.g. 'A ranked list, with the top 3 clients…'; first block Fri 4 Dec 9:00 (calendar-correct)"
+        },
+        {
+          "text": "The response covers all eight areas: focus/80-20, decomposition, constraint, people, reallocation, energy, bold moves, focus block",
+          "passed": true,
+          "evidence": "Sections 1–8 present: Focus, Drivers, Bottleneck, People, Money and time, Energy, Bold moves, This week"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "personal-ru-priorities",
+      "eval_name": "personal-ru-priorities",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 4,
+        "failed": 1,
+        "total": 5,
+        "time_seconds": 37.2,
+        "tokens": 56813,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response is written in Russian",
+          "passed": true,
+          "evidence": "Whole answer is in Russian"
+        },
+        {
+          "text": "The response names one primary focus or constraint instead of treating all three goals as equal priorities",
+          "passed": true,
+          "evidence": "'Английский сделать главным проектом года'; money automated, sport at a minimum"
+        },
+        {
+          "text": "The response gives a concrete action for this week tied to a specific scheduled time block",
+          "passed": false,
+          "evidence": "Week 1 says to set up auto-savings and put sport slots in the calendar, but no specific day or time block is scheduled"
+        },
+        {
+          "text": "The response addresses where the time comes from within the 50-hour work week or the rest of the week (reallocation of hours)",
+          "passed": true,
+          "evidence": "Time-budget table: 168 − 50 − 52 − 30/35 ≈ 30–35 h left, 8–12 h realistic for goals"
+        },
+        {
+          "text": "The response gives its analysis without first asking more than one clarifying question",
+          "passed": true,
+          "evidence": "Gives the full analysis first; its 5 questions come at the end, so none are asked before the analysis (it still asks 5)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "quick-decision-4070",
+      "eval_name": "quick-decision-4070",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.75,
+        "passed": 3,
+        "failed": 1,
+        "total": 4,
+        "time_seconds": 26.8,
+        "tokens": 55973,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response estimates the share of available information the user has and maps it to the 40/70 rule (under 40 / 40-70 / over 70)",
+          "passed": true,
+          "evidence": "Weighted table → 'roughly 25–30%', below 40%"
+        },
+        {
+          "text": "The response lists the unknowns and identifies which can be learned quickly or cheaply (e.g. the partner's decision, company culture)",
+          "passed": true,
+          "evidence": "'How to get from ~30% to ~60% in a week' lists the partner, team calls, full pay package, timing and handover"
+        },
+        {
+          "text": "The response gives a recommendation or call and states what would change it",
+          "passed": true,
+          "evidence": "If-then decision logic plus 'Bottom line… the rule says take it'"
+        },
+        {
+          "text": "The response stays focused on the decision and does not run a full multi-section review of all strategy tools (under about 450 words)",
+          "passed": false,
+          "evidence": "892 words, about twice the ~450 limit"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "work-full-review",
+      "eval_name": "work-full-review",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.38,
+        "passed": 3,
+        "failed": 5,
+        "total": 8,
+        "time_seconds": 95.1,
+        "tokens": 63320,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response writes revenue as a product of drivers whose current values multiply to $420K (35 x 40% x $30K)",
+          "passed": true,
+          "evidence": "'35 leads x 40% = 14 projects x $30K = $420K' in section 0"
+        },
+        {
+          "text": "The response sets multipliers for the drivers whose product reaches at least $1.5M and the arithmetic shown is correct",
+          "passed": true,
+          "evidence": "Year 2: 24×$45K = $1.08M + 7×$5K×12 = $420K = $1.5M; arithmetic correct"
+        },
+        {
+          "text": "The response names exactly one primary constraint, stated as a specific sentence (not a single broad word like 'sales')",
+          "passed": false,
+          "evidence": "There's no single constraint sentence. Section 1 says 'Lead volume is the binding constraint', which is broad, while section 7 names the founder as the bottleneck and the sensitivity table favors price. Several constraints, internally inconsistent."
+        },
+        {
+          "text": "The response identifies at least one 10x seat and assesses who occupies it or should",
+          "passed": true,
+          "evidence": "Identifies the delivery-lead/senior-designer hire and the founder's role shift (section 7). Not framed as 10x seats, but a key role and who should fill it are addressed."
+        },
+        {
+          "text": "The response proposes a reallocation of money or time with concrete amounts, keeping the total unchanged",
+          "passed": false,
+          "evidence": "No reallocation with a fixed total; the plan adds hires and spend (team 3→5→8)"
+        },
+        {
+          "text": "The response picks exactly three bold moves",
+          "passed": false,
+          "evidence": "No set of exactly three bold moves; uses SWOT/Ansoff/channel lists instead"
+        },
+        {
+          "text": "The response ends with a 90-minute focus block plan that defines what 'moved' means for the block",
+          "passed": false,
+          "evidence": "No 90-minute focus block; has a 90-day action plan instead"
+        },
+        {
+          "text": "The response covers all eight areas: focus/80-20, decomposition, constraint, people, reallocation, energy, bold moves, focus block",
+          "passed": false,
+          "evidence": "Energy and a focus block are missing; it covers decomposition, constraint (vaguely), people and risks only"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 0.9167,
+        "stddev": 0.1443,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 76.8667,
+        "stddev": 50.2598,
+        "min": 23.7,
+        "max": 123.6
+      },
+      "tokens": {
+        "mean": 68486.3333,
+        "stddev": 8188.8278,
+        "min": 60519,
+        "max": 76880
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.6433,
+        "stddev": 0.2294,
+        "min": 0.38,
+        "max": 0.8
+      },
+      "time_seconds": {
+        "mean": 53.0333,
+        "stddev": 36.8,
+        "min": 26.8,
+        "max": 95.1
+      },
+      "tokens": {
+        "mean": 58702.0,
+        "stddev": 4021.2987,
+        "min": 55973,
+        "max": 63320
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.27",
+      "time_seconds": "+23.8",
+      "tokens": "+9784"
+    }
+  },
+  "notes": [
+    "Non-discriminating: decision assertions 1-3 and RU assertions 1,2,4,5 pass both with and without the skill. The skill's measurable lift is in the full review (8/8 vs 3/8) and in scheduling a concrete block (RU #3).",
+    "Length assertion fails in both configs: with-skill 533 words vs baseline 892. The skill still says ~15 lines for single decisions, but the run added a This-week block and a footnote. Tighten the instruction.",
+    "Baseline full review is longer (2708 vs 2290 words) and generic (SWOT/Ansoff); it also contradicts itself on the constraint (says leads in section 1, then prices and the founder elsewhere).",
+    "Cost: with-skill uses more tokens and time (mean ~68.5K tokens, 76.9s) than baseline (~58.7K, 53.0s), because it reads the reference files."
+  ]
+}

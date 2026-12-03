@@ -1,0 +1,54 @@
+{
+  "expectations": [
+    {
+      "text": "The response writes revenue as a product of drivers whose current values multiply to $420K (35 x 40% x $30K)",
+      "passed": true,
+      "evidence": "'35 leads × 40% × $30K = 14 projects × $30K = $420K ✓' in section 2"
+    },
+    {
+      "text": "The response sets multipliers for the drivers whose product reaches at least $1.5M and the arithmetic shown is correct",
+      "passed": true,
+      "evidence": "50×40%×$45K = $900K + 10 retainer-years × $60K = $600K = $1.5M; multipliers 50/35·45/30·75/45 = 3.5714 = 1.5M/420K. Re-computed independently: correct"
+    },
+    {
+      "text": "The response names exactly one primary constraint, stated as a specific sentence (not a single broad word like 'sales')",
+      "passed": true,
+      "evidence": "Single constraint: 'We sell every engagement as a one-off $30K design project that ends at handover…' (type: pricing plus an avoided decision)"
+    },
+    {
+      "text": "The response identifies at least one 10x seat and assesses who occupies it or should",
+      "passed": true,
+      "evidence": "Two seats in a table: 'Wins and keeps the big clients' (founder, self-rating requested) and 'Delivery lead' (unknown, promote or hire)"
+    },
+    {
+      "text": "The response proposes a reallocation of money or time with concrete amounts, keeping the total unchanged",
+      "passed": true,
+      "evidence": "Time table moves 2.0+1.5+1.5 = 5.0 h → 5.0 h into constraint blocks, 'Total hours unchanged ✓'; money: 10% = $42K"
+    },
+    {
+      "text": "The response picks exactly three bold moves",
+      "passed": true,
+      "evidence": "Bold-moves table has exactly 3 rows: reprice, retainer, delivery lead"
+    },
+    {
+      "text": "The response ends with a 90-minute focus block plan that defines what 'moved' means for the block",
+      "passed": true,
+      "evidence": "Section 8 table has a '\"Moved\" means' column, e.g. 'A ranked list, with the top 3 clients…'; first block Fri 4 Dec 9:00 (calendar-correct)"
+    },
+    {
+      "text": "The response covers all eight areas: focus/80-20, decomposition, constraint, people, reallocation, energy, bold moves, focus block",
+      "passed": true,
+      "evidence": "Sections 1–8 present: Focus, Drivers, Bottleneck, People, Money and time, Energy, Bold moves, This week"
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 0,
+    "total": 8,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 123.6,
+    "total_duration_seconds": 123.6
+  }
+}
