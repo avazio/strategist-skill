@@ -1,0 +1,54 @@
+{
+  "expectations": [
+    {
+      "text": "The response writes revenue as a product of drivers whose current values multiply to $420K (35 x 40% x $30K)",
+      "passed": true,
+      "evidence": "'35 leads × 40% = 14 projects × $30K = $420K'"
+    },
+    {
+      "text": "The response sets multipliers for the drivers whose product reaches at least $1.5M and the arithmetic shown is correct",
+      "passed": true,
+      "evidence": "50×50%×$60K = $1.5M; 1.43×1.25×2.0 = 3.57; re-computed independently"
+    },
+    {
+      "text": "The response names exactly one primary constraint, stated as a specific sentence (not a single broad word like 'sales')",
+      "passed": true,
+      "evidence": "Single constraint: 'We sell ~$30K projects priced on deliverables, not on the business outcome…' (type: pricing + avoided decision)"
+    },
+    {
+      "text": "The response identifies at least one 10x seat and assesses who occupies it or should",
+      "passed": true,
+      "evidence": "Two seats: 'Wins and prices the big clients' (you) and 'Delivery lead' (rate the two people 1x/3x/10x)"
+    },
+    {
+      "text": "The response proposes a reallocation of money or time with concrete amounts, keeping the total unchanged",
+      "passed": true,
+      "evidence": "Time: 1.6+2.0+1.5 = 5.1 h moved, 'Total unchanged'; money: 10% = $42K moved to the premium seat"
+    },
+    {
+      "text": "The response picks exactly three bold moves",
+      "passed": true,
+      "evidence": "Exactly 3 moves: reprice/productize, niche down, premium delivery-lead hire"
+    },
+    {
+      "text": "The response ends with a 90-minute focus block plan that defines what 'moved' means for the block",
+      "passed": true,
+      "evidence": "Section 8 table with a '\"Moved\" means' column; Fri 4 Dec 9:00 (calendar-correct)"
+    },
+    {
+      "text": "The response covers all eight areas: focus/80-20, decomposition, constraint, people, reallocation, energy, bold moves, focus block",
+      "passed": true,
+      "evidence": "Sections 1–8 all present"
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 0,
+    "total": 8,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 111.1,
+    "total_duration_seconds": 111.1
+  }
+}

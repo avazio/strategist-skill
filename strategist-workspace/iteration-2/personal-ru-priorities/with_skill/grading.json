@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "The response is written in Russian",
+      "passed": true,
+      "evidence": "Whole answer is in Russian"
+    },
+    {
+      "text": "The response names one primary focus or constraint instead of treating all three goals as equal priorities",
+      "passed": true,
+      "evidence": "Focus goes only to English; money is one decision, sport is kept at a minimum"
+    },
+    {
+      "text": "The response gives a concrete action for this week tied to a specific scheduled time block",
+      "passed": true,
+      "evidence": "'Сб 5 дек, 10:00–11:30 (главный блок)' with a defined 'Сдвинулось' output (calendar-correct)"
+    },
+    {
+      "text": "The response addresses where the time comes from within the 50-hour work week or the rest of the week (reallocation of hours)",
+      "passed": true,
+      "evidence": "'Откуда берутся время и силы': 5 h of weekday evenings + 1 h at the weekend = 6 h, covering 4.5 + 1.5 h"
+    },
+    {
+      "text": "The response gives its analysis without first asking more than one clarifying question",
+      "passed": true,
+      "evidence": "No clarifying questions; assumptions are marked [допущение]"
+    },
+    {
+      "text": "The response names specific activities to cut or shrink to free time for the plan, with hours or minutes for each",
+      "passed": true,
+      "evidence": "Names cuts with hours: weekday evening phone/series −1 h × 5 = 5 h; weekend −1 h"
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 99.4,
+    "total_duration_seconds": 99.4
+  }
+}

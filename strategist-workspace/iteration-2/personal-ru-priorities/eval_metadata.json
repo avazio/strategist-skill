@@ -1,0 +1,12 @@
+{
+  "eval_name": "personal-ru-priorities",
+  "prompt": "Работаю 50 часов в неделю. Хочу за год подтянуть английский с B1 до C1, вернуться к спорту (бросила полгода назад) и наконец начать откладывать деньги. Всё время что-то из этого проваливается. Помоги разобраться, на чём сфокусироваться.",
+  "assertions": [
+    "The response is written in Russian",
+    "The response names one primary focus or constraint instead of treating all three goals as equal priorities",
+    "The response gives a concrete action for this week tied to a specific scheduled time block",
+    "The response addresses where the time comes from within the 50-hour work week or the rest of the week (reallocation of hours)",
+    "The response gives its analysis without first asking more than one clarifying question",
+    "The response names specific activities to cut or shrink to free time for the plan, with hours or minutes for each"
+  ]
+}

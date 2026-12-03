@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: combo-bottleneck-focus
+expected_outcome: |
+  Runs only the bottleneck tool, then the focus-block tool: one specific constraint sentence with its type, then a 90-minute block plan that names the cuts freeing the time.

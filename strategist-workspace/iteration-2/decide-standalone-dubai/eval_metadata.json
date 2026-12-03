@@ -1,0 +1,11 @@
+{
+  "eval_name": "decide-standalone-dubai",
+  "prompt": "Got an offer to move to Dubai as head of ops, roughly 40% more pay, start in 6 weeks. I'd be leaving my current team mid-project, and my partner hasn't decided whether they'd come. I know the salary and the role but not much about the company culture or the team. Use the 40/70 thing - should I take it?",
+  "assertions": [
+    "The response estimates the share of available information the user has and maps it to the 40/70 rule (under 40 / 40-70 / over 70)",
+    "The response lists the unknowns and identifies which can be learned quickly or cheaply (e.g. the partner's decision, company culture)",
+    "The response gives a recommendation or call and states what would change it",
+    "The response is under 300 words",
+    "The response ends with a next step of one or two lines, not a separate multi-row plan or table"
+  ]
+}

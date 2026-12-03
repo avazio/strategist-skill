@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The response estimates the share of available information the user has and maps it to the 40/70 rule (under 40 / 40-70 / over 70)",
+      "passed": true,
+      "evidence": "'Weighted overall: roughly 25–30%', below 40%"
+    },
+    {
+      "text": "The response lists the unknowns and identifies which can be learned quickly or cheaply (e.g. the partner's decision, company culture)",
+      "passed": true,
+      "evidence": "'How to get from ~30% to ~60% in a week': partner, team, pay, timing, handover"
+    },
+    {
+      "text": "The response gives a recommendation or call and states what would change it",
+      "passed": true,
+      "evidence": "If-then decision logic plus 'Bottom line… the rule says take it'"
+    },
+    {
+      "text": "The response is under 300 words",
+      "passed": false,
+      "evidence": "892 words, about 3× the 300 limit"
+    },
+    {
+      "text": "The response ends with a next step of one or two lines, not a separate multi-row plan or table",
+      "passed": true,
+      "evidence": "Ends with a 2-sentence 'Bottom line' that includes the next step (the plan sections come before it)"
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 1,
+    "total": 5,
+    "pass_rate": 0.8
+  },
+  "timing": {
+    "executor_duration_seconds": 26.8,
+    "total_duration_seconds": 26.8
+  }
+}

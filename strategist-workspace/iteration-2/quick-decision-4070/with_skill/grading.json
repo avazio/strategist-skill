@@ -1,0 +1,34 @@
+{
+  "expectations": [
+    {
+      "text": "The response estimates the share of available information the user has and maps it to the 40/70 rule (under 40 / 40-70 / over 70)",
+      "passed": true,
+      "evidence": "'Information level: about 35%, which means don't decide yet'"
+    },
+    {
+      "text": "The response lists the unknowns and identifies which can be learned quickly or cheaply (e.g. the partner's decision, company culture)",
+      "passed": true,
+      "evidence": "'Cheap to learn this week:' partner conversation, team/culture calls, start-date ask"
+    },
+    {
+      "text": "The response gives a recommendation or call and states what would change it",
+      "passed": true,
+      "evidence": "'Call: don't accept or decline yet… Lean yes if your partner is in… and the team conversations don't raise red flags'"
+    },
+    {
+      "text": "The response stays focused on the decision and does not run a full multi-section review of all strategy tools (under about 450 words)",
+      "passed": true,
+      "evidence": "273 words (limit ~450); one decision block, no full review"
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 17.6,
+    "total_duration_seconds": 17.6
+  }
+}

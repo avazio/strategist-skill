@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: decide-standalone-dubai
+expected_outcome: |
+  A compact standalone 40/70 call of about 15 lines (under 300 words) with an information estimate, cheap-to-learn unknowns, a call and what would change it, and a one-line next step.

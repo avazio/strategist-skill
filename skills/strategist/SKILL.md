@@ -25,17 +25,21 @@ The whole point is to turn a big, vague goal into **one specific thing to work o
 
 The user may name tools directly, in English or Russian. Respect exactly what they ask for:
 
-| # | Tool | Call it with (EN / RU) | Reference |
-|---|---|---|---|
-| 1 | Recursive 80/20 | "80/20", "focus", "what matters most" / «80/20», «главное» | `references/01-8020.md` |
-| 2 | Decompose the goal | "decompose", "break down", "10x", "3-1.7-2" / «разложи цель», «рост в 10 раз» | `references/02-decompose.md` |
-| 3 | Find the bottleneck | "constraint", "bottleneck", "stuck" / «узкое место», «застрял» | `references/03-constraint.md` |
-| 4 | 10x people + premium pay | "people", "hire", "10x seats", "delegate" / «люди», «найм», «ключевые роли» | `references/04-people.md` |
-| 5 | Reallocate resources | "reallocate", "budget", "where to spend" / «перераспредели», «бюджет» | `references/05-reallocate.md` |
-| 6 | Energy | "energy", "burnout", "sleep" / «энергия», «выгорание», «сон» | `references/06-energy.md` |
-| 7 | Bold moves + 40/70 | "bold move", "decide", "should I", "40/70" / «смелый ход», «решиться», «стоит ли» | `references/07-bold-moves.md` |
-| 8 | 90-minute focus block | "focus block", "execution", "plan my week" / «блок фокуса», «план недели» | `references/08-focus-block.md` |
-| ★ | **Full review: all of the above** | "all", "full", "run everything" / «всё», «полный разбор» | the flow below |
+| # | Tool | Call it with (EN / RU) | Standalone skill | Reference |
+|---|---|---|---|---|
+| 1 | Recursive 80/20 | "80/20", "focus", "what matters most" / «80/20», «главное» | `/st-8020` | `references/01-8020.md` |
+| 2 | Decompose the goal | "decompose", "break down", "10x", "3-1.7-2" / «разложи цель», «рост в 10 раз» | `/st-decompose` | `references/02-decompose.md` |
+| 3 | Find the bottleneck | "constraint", "bottleneck", "stuck" / «узкое место», «застрял» | `/st-bottleneck` | `references/03-constraint.md` |
+| 4 | 10x people + premium pay | "people", "hire", "10x seats", "delegate" / «люди», «найм», «ключевые роли» | `/st-people` | `references/04-people.md` |
+| 5 | Reallocate resources | "reallocate", "budget", "where to spend" / «перераспредели», «бюджет» | `/st-reallocate` | `references/05-reallocate.md` |
+| 6 | Energy | "energy", "burnout", "sleep" / «энергия», «выгорание», «сон» | `/st-energy` | `references/06-energy.md` |
+| 7 | Bold moves + 40/70 | "bold move", "decide", "should I", "40/70" / «смелый ход», «решиться», «стоит ли» | `/st-decide` | `references/07-bold-moves.md` |
+| 8 | 90-minute focus block | "focus block", "execution", "plan my week" / «блок фокуса», «план недели» | `/st-focus` | `references/08-focus-block.md` |
+| ★ | **Full review: all of the above** | "all", "full", "run everything" / «всё», «полный разбор» | `/strategist` | the flow below |
+
+Each tool is also installed as its own lightweight skill (the `st-*` column). Those skills load only that tool, so you can use them on their own or alongside other skills. `/strategist` is the orchestrator: it runs the whole workflow, or the tools you name, in chain order.
+
+**`help`** (or «помощь», or `/strategist` with no situation): reply with a short card and nothing else. The card has the three ways to call the skill (auto-pick, named tools, full review), the tool table above with the `st-*` commands, and 3 one-line examples. Don't run any analysis.
 
 **If the user names tools:** run exactly those, in the order of the chain above, and read only their reference files.
 
@@ -43,7 +47,7 @@ The user may name tools directly, in English or Russian. Respect exactly what th
 
 | Situation | Tools |
 |---|---|
-| "Too many priorities / where do I focus" | 1 → 3 → 8 |
+| "Too many priorities / where do I focus" | 1 → 3 → 8 (tool 8 names what gets cut) |
 | A big numeric goal (revenue, income, savings, weight, followers) | 2 → 3 → 8 |
 | "Growing in several areas but stuck" | 3 → 8 |
 | Hiring, team, delegation, who to rely on | 4 (+5 if money is tight) |
@@ -83,7 +87,7 @@ Write in the user's language. If they write in Russian, answer in natural Russia
 <the analysis: specific, with numbers where possible>
 → So: <one-line takeaway>
 ```
-End with a short **This week** block: the single action, and when it goes into a 90-minute block.
+End with a short **This week** block: the single action, when it goes into a 90-minute block, and **what gets cut to make room** (name the activities and their hours). For a single decision (tool 7 alone), this is **one line**, and the whole answer stays around 15 lines and under 300 words.
 
 **For the full review,** use this exact skeleton:
 ```

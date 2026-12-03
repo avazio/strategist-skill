@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The response names exactly one constraint, stated as a specific sentence (not a broad word like 'growth' or 'marketing')",
+      "passed": true,
+      "evidence": "'Constraint: Nothing in the newsletter gives engaged free readers a specific reason to pay or asks them to…'"
+    },
+    {
+      "text": "The response labels the constraint's type (e.g. process, pricing, hire, partner, avoided decision)",
+      "passed": true,
+      "evidence": "'(type: avoided decision…)'"
+    },
+    {
+      "text": "The response gives a 90-minute block plan with a defined 'moved' output for the block",
+      "passed": true,
+      "evidence": "Two 90-minute blocks, each with a '\"Moved\" means' output (Sat 5 / Sun 6 Dec, calendar-correct)"
+    },
+    {
+      "text": "The response names specific activities to cut or shrink to free the block time, with hours or minutes for each",
+      "passed": true,
+      "evidence": "'Time comes from: skipping one issue this week, about 3 h… 3 h ≥ 3 h'. The two stop-items (redesign tweaks, open-rate checking) have no hours, but the cut that funds the blocks does."
+    },
+    {
+      "text": "The response stays on the two requested tools and does not run a full multi-tool strategic review (no separate 80/20, people, reallocation, energy or bold-moves sections)",
+      "passed": true,
+      "evidence": "Only bottleneck and focus sections; points to /strategist for the rest without running it"
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 0,
+    "total": 5,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 57.1,
+    "total_duration_seconds": 57.1
+  }
+}

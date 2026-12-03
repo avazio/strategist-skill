@@ -1,0 +1,54 @@
+{
+  "expectations": [
+    {
+      "text": "The response writes revenue as a product of drivers whose current values multiply to $420K (35 x 40% x $30K)",
+      "passed": true,
+      "evidence": "'35 leads x 40% = 14 projects x $30K = $420K' in section 0"
+    },
+    {
+      "text": "The response sets multipliers for the drivers whose product reaches at least $1.5M and the arithmetic shown is correct",
+      "passed": true,
+      "evidence": "Year 2: 24×$45K = $1.08M + 7×$5K×12 = $420K = $1.5M; arithmetic correct"
+    },
+    {
+      "text": "The response names exactly one primary constraint, stated as a specific sentence (not a single broad word like 'sales')",
+      "passed": false,
+      "evidence": "There's no single constraint sentence. Section 1 says 'Lead volume is the binding constraint', which is broad, while section 7 names the founder as the bottleneck and the sensitivity table favors price. Several constraints, internally inconsistent."
+    },
+    {
+      "text": "The response identifies at least one 10x seat and assesses who occupies it or should",
+      "passed": true,
+      "evidence": "Identifies the delivery-lead/senior-designer hire and the founder's role shift (section 7). Not framed as 10x seats, but a key role and who should fill it are addressed."
+    },
+    {
+      "text": "The response proposes a reallocation of money or time with concrete amounts, keeping the total unchanged",
+      "passed": false,
+      "evidence": "No reallocation with a fixed total; the plan adds hires and spend (team 3→5→8)"
+    },
+    {
+      "text": "The response picks exactly three bold moves",
+      "passed": false,
+      "evidence": "No set of exactly three bold moves; uses SWOT/Ansoff/channel lists instead"
+    },
+    {
+      "text": "The response ends with a 90-minute focus block plan that defines what 'moved' means for the block",
+      "passed": false,
+      "evidence": "No 90-minute focus block; has a 90-day action plan instead"
+    },
+    {
+      "text": "The response covers all eight areas: focus/80-20, decomposition, constraint, people, reallocation, energy, bold moves, focus block",
+      "passed": false,
+      "evidence": "Energy and a focus block are missing; it covers decomposition, constraint (vaguely), people and risks only"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 5,
+    "total": 8,
+    "pass_rate": 0.38
+  },
+  "timing": {
+    "executor_duration_seconds": 95.1,
+    "total_duration_seconds": 95.1
+  }
+}

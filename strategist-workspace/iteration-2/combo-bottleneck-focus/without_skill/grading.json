@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The response names exactly one constraint, stated as a specific sentence (not a broad word like 'growth' or 'marketing')",
+      "passed": true,
+      "evidence": "Commits to a working hypothesis ('the problem is conversion'), though it's framed inside a 3-branch decision tree"
+    },
+    {
+      "text": "The response labels the constraint's type (e.g. process, pricing, hire, partner, avoided decision)",
+      "passed": false,
+      "evidence": "No constraint type in the process/pricing/hire/partner/avoided-decision sense; funnel-stage labels only. (This assertion partly tests the skill's own vocabulary.)"
+    },
+    {
+      "text": "The response gives a 90-minute block plan with a defined 'moved' output for the block",
+      "passed": true,
+      "evidence": "Block B '90 min… Bottleneck work', plus a 6-week table with an 'Output' per week"
+    },
+    {
+      "text": "The response names specific activities to cut or shrink to free the block time, with hours or minutes for each",
+      "passed": false,
+      "evidence": "'Cut posting back…', 'Freeze design work': cuts named, but no hours for any of them"
+    },
+    {
+      "text": "The response stays on the two requested tools and does not run a full multi-tool strategic review (no separate 80/20, people, reallocation, energy or bold-moves sections)",
+      "passed": true,
+      "evidence": "No separate 80/20, people, reallocation, energy or bold-moves sections"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 2,
+    "total": 5,
+    "pass_rate": 0.6
+  },
+  "timing": {
+    "executor_duration_seconds": 50.4,
+    "total_duration_seconds": 50.4
+  }
+}

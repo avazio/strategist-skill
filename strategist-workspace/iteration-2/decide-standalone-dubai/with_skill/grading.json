@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The response estimates the share of available information the user has and maps it to the 40/70 rule (under 40 / 40-70 / over 70)",
+      "passed": true,
+      "evidence": "'Information level: ~35% → wait, but only 7 days'"
+    },
+    {
+      "text": "The response lists the unknowns and identifies which can be learned quickly or cheaply (e.g. the partner's decision, company culture)",
+      "passed": true,
+      "evidence": "'Cheap to learn (within 7 days): culture and team…; net pay…; start date…'"
+    },
+    {
+      "text": "The response gives a recommendation or call and states what would change it",
+      "passed": true,
+      "evidence": "'Call: Lean yes…' plus what would flip it to no"
+    },
+    {
+      "text": "The response is under 300 words",
+      "passed": true,
+      "evidence": "273 words, under 300"
+    },
+    {
+      "text": "The response ends with a next step of one or two lines, not a separate multi-row plan or table",
+      "passed": true,
+      "evidence": "Ends with one 'Next step:' line (Fri 4 Dec block, decide by Thu 10 Dec)"
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 0,
+    "total": 5,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 18.0,
+    "total_duration_seconds": 18.0
+  }
+}

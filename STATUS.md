@@ -20,3 +20,10 @@
 - Added: README.md, CHANGELOG.md (1.0.0), .gitignore (excludes local state, viewer pid/log, .playwright-mcp), scripts/install.sh (tested: reinstalled for Claude Code, rebuilt the 10-file .skill)
 - Left: Ava's review → v2 fixes (shorter decisions, list the cuts when reallocating) → scripts/install.sh → bump CHANGELOG
 - Session note: worked well when each phase was checked against real output (diffs, recomputed numbers, a screenshot). Friction: the first rules extraction was a skim, and Ava had to ask whether anything was missing.
+
+## v2.0.0: the multi-skill suite (2026-12-03)
+- 9 skills: `/strategist` (orchestrator plus `help`) and 8 standalone `st-*` tools, generated from `skills/strategist/references/` by `scripts/build.py`
+- Installed for Claude Code: all 9 in `~/.claude/skills/` (each diff matches the source; the session shows all 8 `st-*` skills)
+- Claude Desktop: `dist/<name>.zip` built for all 9. **Not yet uploaded.** Ava uploads them in Settings → Capabilities → Skills. Account sync folder checked at 15:18: no strategist.
+- Tests, iteration 2: 28/28 with the skills vs 17/28 without. Four baselines reuse iteration-1 outputs (same prompts); the combo baseline is a fresh run.
+- Left: Desktop uploads (Ava). Optional: run trigger-description optimization for the 9 descriptions. Optional: verify the McKinsey/EIU statistics.

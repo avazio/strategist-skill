@@ -25,6 +25,9 @@ Personal equivalents: relocating, changing career or role, starting a business, 
 - Making the user's values-based choice for them. Lay out the 40/70 analysis, give your recommendation, and leave the final gut check with the user.
 - Presenting the 8% → 50% figure as the user's personal odds. It's a population statistic from cited research.
 
+## Length (single decision)
+Keep it to **about 15 lines and under 300 words.** A decision answer is meant to be read in one minute. Put the known/unknown/cheap-to-learn items on a single line each. The "next step" is **one line** at the end, not a separate plan block. Leave out footnotes about the rule itself.
+
 ## Output (single decision, ~15 lines)
 ```
 ### Decision: <X>  (40/70)
@@ -32,4 +35,5 @@ Known: … · Unknown: … (cheap to learn: …)
 Information level: ~<N>% → <wait / decide now / overdue>
 Gut-check question: <one question>
 **Call:** <recommendation + what would change it + first reversible step>
+Next step: <one line: what, and in which 90-minute block>
 ```

@@ -14,11 +14,12 @@
 ## Adapting to the user
 - If mornings are impossible (shift work, small kids), use the earliest protected slot of peak energy (tool 6). Keep 90 minutes as the default, and don't go below 60 without saying why.
 - Personal goals get the same treatment: one block for the goal (study, a side project, a hard conversation to prepare for).
-- If the hours come from reallocation (tool 5), say where they come from.
+- **Name what gets cut to make room.** A new block has to come from somewhere, so list the specific activities that shrink or stop (e.g. "evening scrolling, 45 min", "Tuesday status call"), with the hours each one frees. A block without a named source of time is the plan most likely to fail.
 
 ## Output
 ```
 ### This week: the 90-minute block
+Time comes from: <cut 1, hours> · <cut 2, hours>  (total ≥ block hours)
 | Day / time | Work on (the constraint) | "Moved" means | Blockers to remove |
 Phone/email rule: …
 Friday review: what moved · what changed · what got in the way · what to change
