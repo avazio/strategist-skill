@@ -42,3 +42,13 @@
   - A Russian Telegram-channel prompt got natural Russian, auto-picked decompose → bottleneck → focus, and the arithmetic checked out.
 - Not done: creating the GPT in ChatGPT (this has to be done by hand in the GPT editor); testing the native ChatGPT/Codex Agent Skills route (the docs say SKILL.md is supported, but how to import into ChatGPT wasn't found).
 - Limits used (8,000-character instructions, 20 knowledge files, 512 MB per file) come from OpenAI community posts quoting the FAQ. The OpenAI help center page itself wasn't checked.
+
+## 2026-12-03: v2.3.0, ChatGPT plugin
+- ChatGPT's plugin upload rejected the Custom GPT zip ("Plugin archive must contain `.codex-plugin/plugin.json` … or `skills/*/SKILL.md`"). I added `chatgpt-plugin/` (generated): `.codex-plugin/plugin.json` with name `strategist` and an interface block, `assets/icon.png`, and the 9 skills with slash commands rewritten as skill names. `install.sh` zips it at the archive root as `dist/strategist-chatgpt-plugin.zip`.
+- Verified:
+  - the manifest fields match a real installed Codex plugin (egm);
+  - the build checks that displayName and shortDescription are at most 30 characters and that no `/st-` commands are left;
+  - Codex CLI 0.154 installed the plugin from a local marketplace, and `codex exec` listed all 9 skills;
+  - the test marketplace, plugin and cache were then removed, and `~/.codex/config.toml` is clean.
+- Not verified: the upload in ChatGPT itself (Ava's step), and how ChatGPT names or namespaces the skills in the `@` picker.
+- Friction: I shipped a zip for the Custom GPT before checking that ChatGPT had a plugin route. I should have read OpenAI's plugin docs first.

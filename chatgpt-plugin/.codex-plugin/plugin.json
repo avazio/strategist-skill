@@ -1,0 +1,39 @@
+{
+  "name": "strategist",
+  "version": "2.3.0",
+  "description": "9 McKinsey-style thinking tools (recursive 80/20, goal decomposition, bottleneck, 10x people, reallocation, energy, 40/70 decisions, 90-minute focus block) for any goal or decision, at work or in personal life. EN + RU. The strategist skill runs the full workflow; st-8020, st-decide and the others run one tool.",
+  "author": {
+    "name": "avazio"
+  },
+  "repository": "https://github.com/avazio/strategist-skill",
+  "license": "UNLICENSED",
+  "keywords": [
+    "strategy",
+    "decision-making",
+    "80-20",
+    "productivity",
+    "planning",
+    "russian"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Strategist",
+    "shortDescription": "Think, decide, focus. EN + RU",
+    "longDescription": "Turns a big, vague goal into one specific thing to work on in a protected 90-minute block this week. Nine skills: strategist (full review, or it picks the tools), st-8020, st-decompose, st-bottleneck, st-people, st-reallocate, st-energy, st-decide and st-focus. Works for business, career and personal life, in English and Russian.",
+    "developerName": "avazio",
+    "category": "Productivity",
+    "capabilities": [
+      "Find the one bottleneck",
+      "Make 40/70 decisions",
+      "Plan a 90-minute focus block"
+    ],
+    "defaultPrompt": [
+      "Full review: I run a 3-person agency at $420K a year and want $1.5M in 2 years",
+      "Should I take a job offer abroad with +40% pay if my partner is undecided?",
+      "Полный разбор: работаю 50 часов в неделю, хочу английский до C1, спорт и копить"
+    ],
+    "brandColor": "#D97757",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

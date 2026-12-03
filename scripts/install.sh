@@ -27,6 +27,8 @@ done
 echo "dist/<name>.skill + .zip: 9 standalone skills, one upload each"
 ( cd "$ROOT" && zip -qr "$ROOT/dist/strategist-chatgpt.zip" chatgpt -x '*.DS_Store' )
 echo "dist/strategist-chatgpt.zip: the Custom GPT pack (see chatgpt/README.md)"
+( cd "$ROOT/chatgpt-plugin" && zip -qr "$ROOT/dist/strategist-chatgpt-plugin.zip" . -x '*.DS_Store' )
+echo "dist/strategist-chatgpt-plugin.zip: the ChatGPT / Codex plugin, files at the archive root"
 
 # 2. Claude Code
 if [ "$MODE" = "--standalone" ]; then

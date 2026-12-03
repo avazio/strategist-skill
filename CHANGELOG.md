@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.3.0 (2026-12-03)
+
+### Added
+- **The ChatGPT / Codex plugin** (`chatgpt-plugin/`, uploaded as `dist/strategist-chatgpt-plugin.zip`): the same 9 skills, with OpenAI's manifest (`.codex-plugin/plugin.json`, including the `interface` block, the icon and 3 starter prompts). The skill files are the standalone `st-*` ones, with `/st-decide`-style commands rewritten as skill names, because ChatGPT has no slash commands for skills.
+- Tested in Codex CLI 0.154: installed from a temporary local marketplace, it listed all 9 skills, and then I removed it.
+
+### Fixed
+- The ChatGPT upload rejected `strategist-chatgpt.zip` (the Custom GPT pack) because it isn't a plugin: its files sit in a `chatgpt/` folder and there's no manifest. That zip is only for the Custom GPT editor; use the new plugin zip for plugin upload.
+
 ## 2.2.0 (2026-12-03)
 
 ### Added
