@@ -27,3 +27,9 @@
 - Claude Desktop: `dist/<name>.zip` built for all 9. **Not yet uploaded.** Ava uploads them in Settings → Capabilities → Skills. Account sync folder checked at 15:18: no strategist.
 - Tests, iteration 2: 28/28 with the skills vs 17/28 without. Four baselines reuse iteration-1 outputs (same prompts); the combo baseline is a fresh run.
 - Left: Desktop uploads (Ava). Optional: run trigger-description optimization for the 9 descriptions. Optional: verify the McKinsey/EIU statistics.
+
+## v2.1.0: the st plugin (2026-12-03)
+- `plugin/` = the `st` plugin (9 skills, `/st:*` commands), plus `.claude-plugin/marketplace.json` at the repo root. `claude plugin validate` passes for both (only a warning about the missing optional icon).
+- Claude Code: the 9 standalone copies in ~/.claude/skills are replaced by the plugin, installed from the GitHub marketplace (see the session log below for verification).
+- Claude Desktop: `dist/st.plugin` is one upload, and Ava uploads it herself. Standalone .zip files are still in dist/.
+- Left: the Desktop upload (Ava); an optional plugin icon; untested runs of help and 5 standalone tools.

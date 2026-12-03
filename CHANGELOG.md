@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.0 (2026-12-03)
+
+### Added
+- **The `st` plugin** (`plugin/`): all 9 skills in one install, with short commands (`/st:strategist`, `/st:8020`, `/st:decompose`, `/st:bottleneck`, `/st:people`, `/st:reallocate`, `/st:energy`, `/st:decide`, `/st:focus`). It passes `claude plugin validate`.
+- **The repo is now a plugin marketplace** (`.claude-plugin/marketplace.json`): `claude plugin marketplace add avazio/strategist-skill`, then `claude plugin install st@strategist-skill`.
+- `dist/st.plugin`: the whole plugin as one Claude Desktop upload.
+
+### Changed
+- `scripts/build.py` also generates the plugin and the marketplace manifest. Inside the plugin, command names are rewritten (`/st-decide` becomes `/st:decide`).
+- `scripts/install.sh` now validates, packages and updates the installed plugin. `--standalone` copies the 9 standalone skills into `~/.claude/skills` instead.
+- The standalone skills (`skills/`) are unchanged and still available one by one.
+
 ## 2.0.0 (2026-12-03)
 
 ### Added

@@ -1,0 +1,19 @@
+{
+  "name": "st",
+  "version": "2.1.0",
+  "description": "Strategist: 9 McKinsey-style thinking tools (recursive 80/20, goal decomposition, bottleneck, 10x people, reallocation, energy, 40/70 decisions, 90-minute focus block) for any goal or decision, at work or in personal life. EN + RU. /st:strategist runs the full workflow; /st:8020, /st:decide etc. run one tool.",
+  "author": {
+    "name": "avazio"
+  },
+  "repository": "https://github.com/avazio/strategist-skill",
+  "license": "UNLICENSED",
+  "keywords": [
+    "strategy",
+    "decision-making",
+    "80-20",
+    "productivity",
+    "planning",
+    "mckinsey",
+    "russian"
+  ]
+}

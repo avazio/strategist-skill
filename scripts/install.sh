@@ -1,30 +1,47 @@
 #!/usr/bin/env bash
-# Build the 8 st-* skills, install all 9 skills into Claude Code, and build Claude Desktop packages.
-# Usage: scripts/install.sh            (run from anywhere)
+# Build everything, then install into Claude Code and build Claude Desktop packages.
+#
+#   scripts/install.sh               plugin mode (default): updates the installed "st" plugin
+#   scripts/install.sh --standalone  copies the 9 separate skills into ~/.claude/skills instead
+#
+# Run from anywhere. Don't use both modes on one machine, or every skill shows up twice.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+MODE="${1:-plugin}"
 
-# 0. Regenerate st-* skills from skills/strategist/references (single source of truth)
+# 0. Regenerate st-* skills, the plugin and the marketplace manifest (single source: skills/strategist/references)
 python3 "$ROOT/scripts/build.py"
+claude plugin validate "$ROOT/plugin" >/dev/null && claude plugin validate "$ROOT" >/dev/null \
+  && echo "validate: plugin + marketplace ok"
 
+# 1. Claude Desktop packages
 mkdir -p "$ROOT/dist"
-n=0
+rm -f "$ROOT"/dist/*.skill "$ROOT"/dist/*.zip "$ROOT"/dist/*.plugin
+( cd "$ROOT/plugin" && zip -qr "$ROOT/dist/st.plugin" . -x '*.DS_Store' )
+echo "dist/st.plugin  ($(unzip -Z1 "$ROOT/dist/st.plugin" | grep -c 'SKILL.md$') skills): the whole plugin, one upload"
 for SRC in "$ROOT"/skills/*/; do
   NAME="$(basename "$SRC")"
-  DEST="$HOME/.claude/skills/$NAME"
-
-  # 1. Claude Code: mirror the skill folder (test cases excluded)
-  mkdir -p "$DEST"
-  rsync -a --delete --exclude evals "$SRC" "$DEST/"
-  diff -rq --exclude evals "$SRC" "$DEST" >/dev/null
-
-  # 2. Claude Desktop: dist/<name>.skill (committed) + dist/<name>.zip (same bytes, for the upload dialog)
-  rm -f "$ROOT/dist/$NAME.skill" "$ROOT/dist/$NAME.zip"
   ( cd "$ROOT/skills" && zip -qr "$ROOT/dist/$NAME.skill" "$NAME" -x "$NAME/evals/*" '*.DS_Store' )
   cp "$ROOT/dist/$NAME.skill" "$ROOT/dist/$NAME.zip"
-  printf '  %-15s Claude Code: ok   Desktop: dist/%s.zip (%s files)\n' \
-    "$NAME" "$NAME" "$(unzip -Z1 "$ROOT/dist/$NAME.skill" | grep -vc '/$')"
-  n=$((n + 1))
 done
-echo "Installed $n skills into ~/.claude/skills and built $n Desktop packages in dist/."
-echo "Claude Desktop: Settings > Capabilities > Skills > Upload skill, one .zip per skill."
+echo "dist/<name>.skill + .zip: 9 standalone skills, one upload each"
+
+# 2. Claude Code
+if [ "$MODE" = "--standalone" ]; then
+  for SRC in "$ROOT"/skills/*/; do
+    NAME="$(basename "$SRC")"
+    mkdir -p "$HOME/.claude/skills/$NAME"
+    rsync -a --delete --exclude evals "$SRC" "$HOME/.claude/skills/$NAME/"
+  done
+  echo "Claude Code: 9 standalone skills copied into ~/.claude/skills"
+else
+  if claude plugin marketplace list 2>/dev/null | grep -q 'strategist-skill'; then
+    claude plugin marketplace update strategist-skill >/dev/null
+    claude plugin update st@strategist-skill >/dev/null || true
+    echo "Claude Code: st plugin updated from the strategist-skill marketplace (restart Claude Code to load changes)"
+  else
+    echo "Claude Code: first-time setup, run:"
+    echo "  claude plugin marketplace add avazio/strategist-skill"
+    echo "  claude plugin install st@strategist-skill"
+  fi
+fi
