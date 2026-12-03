@@ -8,3 +8,5 @@ strategist-workspace/*/feedback.json
 progress-state.md
 progress-state.auto.md
 __pycache__/
+# upload copy of dist/strategist.skill
+dist/*.zip
