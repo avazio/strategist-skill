@@ -14,3 +14,9 @@
 - Tests, iteration 1: 16/17 checks passed with the skill vs 10/17 without. Viewer results in `strategist-workspace/iteration-1/`
 - Known issues for v2: single-decision answers run long (533 words); the Russian case didn't list what to cut to free hours
 - Note: the Claude Code copy doesn't update itself. After editing `strategist/`, re-run the rsync and re-package
+
+## Repo (2026-12-03)
+- Private GitHub repo: https://github.com/avazio/strategist-skill (branch `main`)
+- Added: README.md, CHANGELOG.md (1.0.0), .gitignore (excludes local state, viewer pid/log, .playwright-mcp), scripts/install.sh (tested: reinstalled for Claude Code, rebuilt the 10-file .skill)
+- Left: Ava's review → v2 fixes (shorter decisions, list the cuts when reallocating) → scripts/install.sh → bump CHANGELOG
+- Session note: worked well when each phase was checked against real output (diffs, recomputed numbers, a screenshot). Friction: the first rules extraction was a skim, and Ava had to ask whether anything was missing.
