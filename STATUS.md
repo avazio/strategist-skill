@@ -30,6 +30,6 @@
 
 ## v2.1.0: the st plugin (2026-12-03)
 - `plugin/` = the `st` plugin (9 skills, `/st:*` commands), plus `.claude-plugin/marketplace.json` at the repo root. `claude plugin validate` passes for both (only a warning about the missing optional icon).
-- Claude Code: the 9 standalone copies in ~/.claude/skills are replaced by the plugin, installed from the GitHub marketplace (see the session log below for verification).
+- Claude Code: the 9 standalone copies in ~/.claude/skills are replaced by the plugin, installed from the GitHub marketplace as st@strategist-skill v2.1.0 (enabled; diff matches plugin/; about 1,585 always-on tokens).
 - Claude Desktop: `dist/st.plugin` is one upload, and Ava uploads it herself. Standalone .zip files are still in dist/.
 - Left: the Desktop upload (Ava); an optional plugin icon; untested runs of help and 5 standalone tools.
